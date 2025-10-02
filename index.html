@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spanish Flashcards - Learn Spanish Words</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Spanish Flashcards</h1>
+            <p class="subtitle">Learn the top 1000 Spanish words</p>
+        </header>
+
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+            <span class="progress-text" id="progressText">Card 1 / 1000</span>
+        </div>
+
+        <div class="flashcard-container">
+            <div class="flashcard" id="flashcard">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <div class="word-content">
+                            <h2 id="spanishWord">Click to start</h2>
+                            <p class="hint">Click card to flip</p>
+                        </div>
+                    </div>
+                    <div class="flashcard-back">
+                        <div class="word-content">
+                            <h2 id="englishWord">Translation</h2>
+                            <div class="examples" id="examples">
+                                <p class="example">Example sentence</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="btn btn-secondary" id="prevBtn">← Previous</button>
+            <button class="btn btn-primary" id="shuffleBtn">🔀 Shuffle</button>
+            <button class="btn btn-secondary" id="nextBtn">Next →</button>
+        </div>
+
+        <div class="stats">
+            <div class="stat-item">
+                <span class="stat-label">Total Cards:</span>
+                <span class="stat-value" id="totalCards">1000</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Current:</span>
+                <span class="stat-value" id="currentCard">1</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="words-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
